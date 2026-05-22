@@ -72,4 +72,4 @@ scraper/
 
 ## Author
 
-Favs — [@Favouroseg](https://github.com/Favouroseg)
+Favour Oseghale — [@Favouroseg](https://github.com/Favouroseg)
